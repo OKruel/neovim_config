@@ -27,7 +27,6 @@ require("config-modules.plugins.themes.gruvbox")
 require("config-modules.plugins.ai.copilot")
 require("config-modules.plugins.ai.copilot-chat")
 require("config-modules.plugins.ai.avante")
-require("config-modules.plugins.ai.chat-gpt")
 
 
 -- Plugins with custom configuration files

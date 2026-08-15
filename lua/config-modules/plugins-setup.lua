@@ -289,19 +289,6 @@ return packer.startup(function(use)
     },
   })
 
-  -- ChatGpt
-  use({
-    "jackMort/ChatGPT.nvim",
-    config = function()
-      require("chatgpt").setup()
-    end,
-    requires = {
-      "MunifTanjim/nui.nvim",
-      "nvim-lua/plenary.nvim",
-      "nvim-telescope/telescope.nvim",
-    }
-  })
-
   --- Avante Cursor IDE Simulator
   -- Required plugins
   use('stevearc/dressing.nvim')
