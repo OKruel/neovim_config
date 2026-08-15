@@ -61,13 +61,15 @@ end
 --   on_attach = on_attach,
 -- })
 
-lspconfig["bashls"].setup({
+vim.lsp.config("bashls", {
   capabilities = capabilities,
   on_attach = on_attach,
   filetypes = { "sh", "zsh" },
 })
+vim.lsp.enable("bashls")
 
-lspconfig["powershell_es"].setup({
+
+vim.lsp.config("powershell_es", {
   capabilities = capabilities,
   bundle_path = vim.fn.stdpath("data") .. "/mason/packages/powershell-editor-services",
   shell = "pwsh",
@@ -77,8 +79,9 @@ lspconfig["powershell_es"].setup({
   on_attach = on_attach,
   filetypes = { "ps1", "psd1", "psm1" },
 })
+vim.lsp.enable("powershell_es")
 
-lspconfig["azure_pipelines_ls"].setup({
+vim.lsp.config("azure_pipelines_ls", {
   capabilities = capabilities,
   on_attach = on_attach,
   root_dir = function(fname)
@@ -100,50 +103,45 @@ lspconfig["azure_pipelines_ls"].setup({
     },
   },
 })
+vim.lsp.enable("azure_pipelines_ls")
 
-lspconfig["dockerls"].setup({
+vim.lsp.config("dockerls", {
   capabilities = capabilities,
   on_attach = on_attach,
 })
+vim.lsp.enable("dockerls")
 
-lspconfig["docker_compose_language_service"].setup({
+vim.lsp.config("terraformls", {
   capabilities = capabilities,
   on_attach = on_attach,
 })
+vim.lsp.enable("terraformls")
 
-lspconfig["terraformls"].setup({
+vim.lsp.config("jsonls", {
   capabilities = capabilities,
   on_attach = on_attach,
 })
+vim.lsp.enable("jsonls")
 
-lspconfig["jsonls"].setup({
+vim.lsp.config("biome", {
   capabilities = capabilities,
   on_attach = on_attach,
 })
+vim.lsp.enable("biome")
 
-lspconfig["biome"].setup({
+vim.lsp.config("lua_ls", {
   capabilities = capabilities,
   on_attach = on_attach,
 })
+vim.lsp.enable("lua_ls")
 
-lspconfig["lua_ls"].setup({
+vim.lsp.config("ts_ls", {
   capabilities = capabilities,
   on_attach = on_attach,
 })
+vim.lsp.enable("ts_ls")
 
-
-lspconfig["ts_ls"].setup({
-  capabilities = capabilities,
-  on_attach = on_attach,
-})
-
-
-lspconfig["html"].setup({
-  capabilities = capabilities,
-  on_attach = on_attach,
-})
-
-lspconfig["bicep"].setup({
+vim.lsp.config("bicep", {
   capabilities = capabilities,
   on_attach = on_attach,
   -- cmd = { "bicep-lsp", "--stdio" },
@@ -169,21 +167,7 @@ lspconfig["bicep"].setup({
     },
   },
 })
-
--- -- configure yaml language server
--- lspconfig["yamlls"].setup({
---   capabilities = capabilities,
---   on_attach = on_attach,
---   settings = {
---     yaml = {
---       schemas = {
---         ["https://json.schemastore.org/github-workflow.json"] = ".github/workflows/*.{yml,yaml}",
---         ["https://json.schemastore.org/github-action.json"] = ".github/action.{yml,yaml}",
---       },
---     },
---   },
---   -- filetypes = { "yaml", "yml" },
--- })
+vim.lsp.enable("bicep")
 
 
 vim.lsp.set_log_level("debug")

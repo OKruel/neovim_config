@@ -26,6 +26,9 @@ keymap.set("n", "<leader>ph", ":nohl<CR>", { desc = "Clear the highlighted words
 keymap.set("n", "<leader>pd", "a<C-R>=strftime('[%F - %A]')<CR><Esc>", { desc = "Insert the current date" })
 keymap.set("n", "<leader>pc", "gg0VGy", { desc = "Personal - Copy entire file" })
 
+-- Markdown Preview
+keymap.set("n", "<leader>mp", "<cmd>MarkdownPreviewToggle<CR>", { desc = "Markdown Toggle Preview browser" })
+
 -- Whitespace
 keymap.set("n", "<Leader>pw", require("whitespace-nvim").trim, { desc = "Personal - Trim whitespaces" })
 
@@ -74,16 +77,15 @@ keymap.set("n", "<leader>Fa", "zR", { desc = "Open all foldings" })
 keymap.set("n", "<leader>cS", ":Copilot status<cr>", { desc = "Copilot activation status" })
 keymap.set("v", "<leader>cp", ":Copilot panel<cr>", { desc = "Copilot multiple suggestions panel" })
 keymap.set("n", "<leader>cp", ":Copilot panel<cr>", { desc = "Copilot multiple suggestions panel" })
--- Github Copilot Chat
-keymap.set("n", "<leader>ci", ":CopilotChat<cr>", { desc = "CopilotChat - Input" })
-keymap.set("n", "<leader>ct", ":CopilotChatToggle<cr>", { desc = "CopilotChat - Toggle" })
-keymap.set("n", "<leader>cr", ":CopilotChatReset<cr>", { desc = "CopilotChat - Reset chat" })
-keymap.set("n", "<leader>cs", ":CopilotChatSave<cr>", { desc = "CopilotChat - Save chat history" })
-keymap.set("n", "<leader>cl", ":CopilotChatLoad<cr>", { desc = "CopilotChat - Load chat history" })
-keymap.set("n", "<leader>cm", ":CopilotChatModels<cr>", { desc = "CopilotChat - Models" })
-keymap.set("n", "<leader>ce", ":CopilotChatPrompts explain<cr>", { desc = "CopilotChat - Explain selected code" })
 
--- Avante Copilot
+--- Code Companion
+keymap.set("n", "<leader>cc", "<cmd>CodeCompanionChat Toggle<CR>", { desc = "CodeCompanion Chat" })
+keymap.set("n", "<leader>ca", "<cmd>CodeCompanionActions<CR>", { desc = "CodeCompanion Actions" })
+keymap.set("n", "<leader>ci", "<cmd>CodeCompanion<CR>", { desc = "CodeCompanion Inline" })
+keymap.set("v", "<leader>ca", "<cmd>CodeCompanionActions<CR>", { desc = "CodeCompanion Actions" })
+keymap.set("v", "<leader>cc", "<cmd>CodeCompanionChat Add<CR>", { desc = "Add to CodeCompanion Chat" })
+
+-- Avante
 keymap.set("n", "<leader>aa", ":AvanteAsk<cr>", { desc = "Avante - Single question mode" })
 keymap.set("n", "<leader>at", ":AvanteChat<cr>", { desc = "Avante - Toggle Chat Mode" })
 keymap.set("n", "<leader>an", ":AvanteChatNew<cr>", { desc = "Avante - New Chat Mode" })

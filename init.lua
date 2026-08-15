@@ -17,6 +17,8 @@ require("config-modules.plugins.lsp.lspsaga")   -- Used with live_grep telescope
 require("config-modules.plugins.lsp.lspconfig") -- Installation of LSPs
 require("config-modules.plugins.lsp.fidget")    -- Displays LSPs status
 require("config-modules.plugins.lsp.trouble")    -- Displays diagnostics in a list
+require("config-modules.plugins.lsp.conform")    -- Apply formatters to the text
+require("config-modules.plugins.lsp.nvim-lint")    -- Apply linters to the text
 
 -- Plugins of Nvim Themes
 require("config-modules.plugins.themes.catppuccin")
@@ -25,8 +27,8 @@ require("config-modules.plugins.themes.gruvbox")
 
 -- Plugins of artificial intelligence
 require("config-modules.plugins.ai.copilot")
-require("config-modules.plugins.ai.copilot-chat")
 require("config-modules.plugins.ai.avante")
+require("config-modules.plugins.ai.codecompanion")
 
 
 -- Plugins with custom configuration files
